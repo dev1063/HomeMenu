@@ -1,0 +1,27 @@
+name: HomeGUI
+version: ${project.version}
+main: com.tuservidor.homegui.Main
+api-version: "1.21"
+authors:
+  - TuServidor
+description: Menú GUI para gestionar homes de EssentialsX
+
+depend:
+  - Essentials
+
+commands:
+  homes:
+    description: Abre el menú de homes
+    usage: /<command>
+    permission: homegui.use
+    aliases:
+      - homemenu
+      - myhomes
+
+permissions:
+  homegui.use:
+    description: Permite usar el menú de homes (/homes)
+    default: true
+  homegui.admin:
+    description: Acceso administrativo a HomeGUI
+    default: op
